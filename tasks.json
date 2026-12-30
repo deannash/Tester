@@ -1,0 +1,38 @@
+[
+  {
+    "id": "9eb90a7f",
+    "name": "Ping",
+    "command": "powershell -Command Write-Output tick",
+    "mode": "recurring",
+    "next_run": "2026-04-17T07:31:20.196984+00:00",
+    "interval_seconds": 60,
+    "enabled": true,
+    "last_run": "2026-04-17T07:30:37.911030+00:00",
+    "last_status": 1073807364,
+    "last_output": "tick"
+  },
+  {
+    "id": "951db7b5",
+    "name": "Once",
+    "command": "powershell -Command Write-Output done",
+    "mode": "once",
+    "next_run": "2026-04-15T23:00:00+00:00",
+    "interval_seconds": null,
+    "enabled": false,
+    "last_run": "2026-04-15T23:31:33.812459+00:00",
+    "last_status": 0,
+    "last_output": "done"
+  },
+  {
+    "id": "d5da0f99",
+    "name": "Reminder",
+    "command": "powershell -Command Write-Output done",
+    "mode": "once",
+    "next_run": "2026-04-16T01:30:00+00:00",
+    "interval_seconds": null,
+    "enabled": false,
+    "last_run": "2026-04-16T02:08:24.880087+00:00",
+    "last_status": 0,
+    "last_output": "done"
+  }
+]
